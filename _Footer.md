@@ -7,5 +7,5 @@
 [Return to Main Repository](../) | [Report a Network Bug](../issues) | [Back to Wiki Home](Home)
 
 <div align="center">
-  <sub>Neural Link Active // Build v3.1.0 // The Overseer is Watching</sub>
+  <sub>Neural Link Active // Build v4.0.0 // The Overseer is Watching</sub>
 </div>
